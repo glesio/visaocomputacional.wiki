@@ -1,3 +1,0 @@
-
-
-   Teoria              Código               Resultados
