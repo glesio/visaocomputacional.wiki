@@ -6,4 +6,4 @@ Welcome to the visaocomputacional wiki!
 
 2.[Filtros](filtros)
 
-3. Histograma
+3.[Histograma](Histograma)
