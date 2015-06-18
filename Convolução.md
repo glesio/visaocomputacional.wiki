@@ -3,3 +3,40 @@
 <img src="https://cloud.githubusercontent.com/assets/12958486/8243534/367b4c62-15ee-11e5-8aea-305345ab275d.jpg" width="200px" />
 
 
+```python
+from visao.util import Util
+from skimage import filter
+from skimage import io
+from skimage.color import rgb2gray
+from matplotlib import pyplot
+
+class Convolucao(object):
+
+    def __init__(self, blur = 8, image_name = 'macrophyllum/l04.jpg'):
+        self.__blur_size = blur
+        self.__image_path = Util.image_path(image_name)
+
+    def __convolucao(self):
+        self.__img = io.imread(self.__image_path)
+        self.__img_blurred = filter.gaussian_filter(self.__img, self.__blur_size)
+        self.__img_sobel = filter.sobel(rgb2gray(self.__img))
+
+    def run(self):
+
+        self.__convolucao()        
+
+        pyplot.subplot(131)
+        pyplot.annotate('Imagem Original', xy=(30, 0), color='black') 
+        pyplot.imshow(self.__img, vmin=0, vmax=1)
+        
+        pyplot.subplot(132)
+        pyplot.annotate('Imagem Gaussiana P.B', xy=(30, 0), color='black')
+        pyplot.imshow(self.__img_blurred, vmin=0, vmax=1)
+
+        pyplot.subplot(133)
+        pyplot.annotate('Imagem Sobel P.A', xy=(30, 0), color='white')
+        pyplot.imshow(self.__img_sobel, vmin=0, vmax=1, cmap='gray')
+
+        pyplot.show()
+
+```
