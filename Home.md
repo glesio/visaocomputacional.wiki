@@ -1,3 +1,4 @@
 Welcome to the visaocomputacional wiki!
 
-1) [Filtros](filtros)
+1) [Convolução](Convolução)
+2) [Filtros](filtros)
