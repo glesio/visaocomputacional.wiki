@@ -1,7 +1,15 @@
 Leitura e filtragem de imagens por convolução (com máscaras de filtros passa baixas para borramento e passa altas para detectar bordas no domínio do espaço)
 
 # Teoria
-Convolução é o processo de mover uma máscara (filtro rotacionado em 180º) pela imagem e calcular a soma dos produtos em cada posição.
+**Convolução** é o processo de mover uma máscara (filtro rotacionado em 180º) pela imagem e calcular a soma dos produtos em cada posição. Considerando que uma imagem é uma matriz de números e um filtro é uma sequência de números: A convolução de um filtro por uma imagem significa efetuar cálculos matemáticos entre os dois elementos citados de forma a gerar uma nova imagem.
+
+**Filtro Passa-Baixa:** Filtros de suavização utilizados para borramento e redução de ruído. O borramento é aplicado em tarefas de pré-processamento, como remoção de pequenos detalhes da imagem antes da extração de objetos e conexão de pequenas descontinuidades em linhas ou curvas.[GONZALEZ e WOODS,2010] 
+
+
+
+
+**Filtro Passa-Alta:** 
+
 
 # Código
 
