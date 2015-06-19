@@ -11,6 +11,7 @@ Filtragem adaptativa de imagens (filtro de Wiener adaptativo para remoção de r
 #Código
 
 #Resultados
+<img src="https://cloud.githubusercontent.com/assets/12958486/8254522/8f69338a-166f-11e5-8b10-3c89a23e87e7.jpg" width="800px" />
 
 #Referências
  CATTIN, Philippe. Image Restoration: Introduction to Signal and Image Processing MIAC, University of Basel. Disponível em: http://miac.unibas.ch/SIP/06-Restoration.html. 2012.
