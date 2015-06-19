@@ -1,7 +1,9 @@
-# Convolução
+Leitura e filtragem de imagens por convolução (com máscaras de filtros passa baixas para borramento e passa altas para detectar bordas no domínio do espaço)
 
-<img src="https://cloud.githubusercontent.com/assets/12958486/8243534/367b4c62-15ee-11e5-8aea-305345ab275d.jpg" width="200px" />
+# Teoria
+Convolução é o processo de mover uma máscara (filtro rotacionado em 180º) pela imagem e calcular a soma dos produtos em cada posição.
 
+# Código
 
 ```python
 from visao.util import Util
@@ -40,3 +42,8 @@ class Convolucao(object):
         pyplot.show()
 
 ```
+# Resultados
+<img src="https://cloud.githubusercontent.com/assets/12958486/8243534/367b4c62-15ee-11e5-8aea-305345ab275d.jpg" width="200px" />
+
+##Referências
+GONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens. 3º ed. Prentice Hall, 2010.
