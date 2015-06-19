@@ -59,6 +59,8 @@ class Convolucao(object):
 ```
 # Resultados
 <img src="https://cloud.githubusercontent.com/assets/12958486/8243534/367b4c62-15ee-11e5-8aea-305345ab275d.jpg" width="200px" />
+<img src="https://cloud.githubusercontent.com/assets/12958486/8254522/8f69338a-166f-11e5-8b10-3c89a23e87e7.jpg" width="800px" />
+
 
 ##Referências
 GONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens. 3º ed. Prentice Hall, 2010.
