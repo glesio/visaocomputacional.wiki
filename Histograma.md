@@ -10,5 +10,5 @@ Geração do histograma das imagens e binarização com o algoritmo de Otsu
 #Código
 
 #Resultados
-
+<img src="https://cloud.githubusercontent.com/assets/12958486/8255850/52cbdc16-1679-11e5-9f6c-796683a21d7c.jpg" width="800px" />
 ##Referências
