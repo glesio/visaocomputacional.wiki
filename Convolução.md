@@ -3,13 +3,20 @@ Leitura e filtragem de imagens por convolução (com máscaras de filtros passa 
 # Teoria
 **Convolução** é o processo de mover uma máscara (filtro rotacionado em 180º) pela imagem e calcular a soma dos produtos em cada posição. Considerando que uma imagem é uma matriz de números e um filtro é uma sequência de números: A convolução de um filtro por uma imagem significa efetuar cálculos matemáticos entre os dois elementos citados de forma a gerar uma nova imagem.
 
-**Filtro Passa-Baixa:** Filtros de suavização utilizados para borramento e redução de ruído. O borramento é aplicado em tarefas de pré-processamento, como remoção de pequenos detalhes da imagem antes da extração de objetos e conexão de pequenas descontinuidades em linhas ou curvas.[GONZALEZ e WOODS,2010] 
+**Filtro Passa-Baixa:** Filtros de suavização utilizados para borramento e redução de ruído. O borramento é aplicado em tarefas de pré-processamento, como remoção de pequenos detalhes da imagem antes da extração de objetos e conexão de pequenas descontinuidades em linhas ou curvas [GONZALEZ e WOODS,2010].
+
+Exemplo de Filtros Passa-Baixa: 
+  1. Filtros da Média
+  2. Filtro Gaussiano: 
 
 
+**Filtro Passa-Alta:** O objetivo do filtro passa-alta é salientar transições de intensidade para o aumento da nitidez de uma imagem. A utilização desse filtro em imagens são variadas e incluem aplicações como impressão eletrônica, imagens médicas, inspeção industrial e navegação autônoma em sistemas militares [GONZALEZ e WOODS,2010]. 
 
-
-**Filtro Passa-Alta:** 
-
+Exemplo de Filtros Passa-Alta:
+ 1. Filtro Laplaciano
+ 2. Filtro de Sobel:  O filtro Sobel calcula o gradiente da intensidade da imagem em cada ponto, dando a direção da maior variação de claro para escuro e a quantidade de variação nessa direcção. Com isto consegue-se estimar a presença de uma transição claro-escuro e qual a orientação. Como as variações claro-escuro intensas correspondem a fronteiras bem definidas entre objectos, consegue-se fazer a detecção de contornos [WIKIPEDIA, 2015].
+ 
+  
 
 # Código
 
@@ -55,3 +62,5 @@ class Convolucao(object):
 
 ##Referências
 GONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens. 3º ed. Prentice Hall, 2010.
+
+WIKIPEDIA - Filtro Sobel. Disponível em: https://pt.wikipedia.org/wiki/Filtro_Sobel. Acesso em 18/06/2015.
