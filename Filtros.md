@@ -15,3 +15,5 @@ Filtragem adaptativa de imagens (filtro de Wiener adaptativo para remoção de r
 
 #Referências
  CATTIN, Philippe. Image Restoration: Introduction to Signal and Image Processing MIAC, University of Basel. Disponível em: http://miac.unibas.ch/SIP/06-Restoration.html. 2012.
+
+GONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens. 3º ed. Prentice Hall, 2010.
