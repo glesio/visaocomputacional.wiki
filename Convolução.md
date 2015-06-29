@@ -63,6 +63,10 @@ if __name__ == '__main__':
 
 ```
 ##Função Image_Path
+A função image_path serve para automatizar a busca por imagens que serão processadas. Com essa função, as imagens armazenadas na pasta "images" serão acessadas e no código principal acrescenta-se o restante do caminho. Salve este código como function.py e basta chamar a biblioteca com a linha 
+(i) from function import image_path
+
+
 ```python
 import os 
 def image_path(image_name = ''):    
