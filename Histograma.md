@@ -73,3 +73,4 @@ Os resultados mostram a imagem original, seguida pela imagem binarizada e por fi
 
 <img src="https://cloud.githubusercontent.com/assets/12958486/8255850/52cbdc16-1679-11e5-9f6c-796683a21d7c.jpg" width="800px" />
 ##Referências
+GONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens. 3º ed. Prentice Hall, 2010.
