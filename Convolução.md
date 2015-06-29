@@ -21,6 +21,7 @@ Exemplo de Filtros Passa-Alta:
 # Código
 
 ```python
+
 from function import image_path
 from skimage import filter
 from skimage import io
@@ -60,8 +61,14 @@ class Convolucao(object):
 # Run Code
 if __name__ == '__main__':     
     Convolucao().run()
-
 ```
+A linha de código abaixo define os valores de variáveis que serão utilizadas ao longo do programa:
+Nível de Borramento = 8
+Endereço da imagem que será processada: macrophyllum/l04.jpg
+```python
+def __init__(self, blur = 8, image_name = 'macrophyllum/l04.jpg'):
+```
+
 ##Função Image_Path
 A função image_path serve para automatizar a busca por imagens que serão processadas. Com essa função, as imagens armazenadas na pasta "images" serão acessadas e no código principal acrescenta-se o restante do caminho. Salve este código como function.py e basta chamar a biblioteca com a linha 
 (i) from function import image_path
