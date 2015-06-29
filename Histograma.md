@@ -56,6 +56,20 @@ class Otsu(object):
 if __name__ == '__main__':
     Otsu().run()
 ```
+A função Transform (i)carrega a imagem, (ii) transforma em escala de cinza, (iii) calcula o limiar na variável otsu, (iv) cria a imagem binarizada na variável img_gray (v) Os dados do histograma e limiar são armazenados nas variáveis hist e bins_center.
+
+```python
+        self.__img = io.imread(self.__img_path)
+        self.__img_gray = io.imread(self.__img_path, True)
+        self.__otsu = filter.threshold_otsu(self.__img_gray)
+        self.__img_gray = self.__img_gray < self.__otsu
+        # buscar função otsu  ou gerar nova imagem com for {0,1}
+        self.__hist, self.__bins_center = exposure.histogram(self.__img_gray) # img < val | im
+```
+
+
 #Resultados
+Os resultados mostram a imagem original, seguida pela imagem binarizada e por fim o histograma da imagem binarizada. Como é possível observar, a imagem binarizada contém pouco mais de 800.000 pixels pretos (0) e pouco mais de 200.000 pixels brancos (1).
+
 <img src="https://cloud.githubusercontent.com/assets/12958486/8255850/52cbdc16-1679-11e5-9f6c-796683a21d7c.jpg" width="800px" />
 ##Referências
