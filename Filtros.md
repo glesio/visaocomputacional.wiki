@@ -48,8 +48,19 @@ if __name__ == '__main__':
     Filtro().run()
 
 ```
+A função Transform faz a leitura da imagem, aplica o ruído gaussiano e por fim a imagem ruídosa é filtrada com wiener (janela de dimensões 5x5).
+
+```python
+def __transform(self):
+        self.__img_gray = io.imread(self.__img_path, True)
+        self.__img_noise = random_noise(self.__img_gray, mode='gaussian')
+        self.__img_wiener = wiener(self.__img_noise, (5,5))
+```
+A função run mostra os resultados na tela.
 
 #Resultados
+Os resultados mostram a imagem original, seguida pela imagem com ruído gaussiano e por fim a imagem filtrada com o filtro de wiener. 
+
 <img src="https://cloud.githubusercontent.com/assets/12958486/8255427/44bab17c-1676-11e5-9450-ca2ab84734af.jpg" width="800px" />
 
 #Referências
