@@ -99,3 +99,6 @@ Comprimento de Arco = Perímetro
 
 Area
 224087
+
+#Referências
+LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
