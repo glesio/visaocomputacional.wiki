@@ -1,7 +1,7 @@
 Extração paramétrica do contorno das imagens (capturar a forma dos objetos): algoritmo do "ceguinho"
 
 #Teoria
-Extração paramétrica do contorno consiste em identificar os pontos que compõem as bordas de um objeto. Bordas são regiões onde a diferença de intensidade entre pixels vizinhos é alta. Segundo [LEVADA, 2015], a extração paramétrica de contorno serve para obter a curva parametrizada por comprimento de arco (vetores x(t) e y(t) que definem o contorno).
+**Extração paramétrica do contorno** consiste em identificar os pontos que compõem as bordas de um objeto. Bordas são regiões onde a diferença de intensidade entre pixels vizinhos é alta. Segundo [LEVADA, 2015], a extração paramétrica de contorno serve para obter a curva parametrizada por comprimento de arco (vetores x(t) e y(t) que definem o contorno).
 
 
 #Código
