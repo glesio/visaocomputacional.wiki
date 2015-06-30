@@ -46,5 +46,6 @@ plt.show()
 ```
 #Resultados
 
+<img src="https://cloud.githubusercontent.com/assets/12958486/8438825/aa79eb6a-1f3e-11e5-97fa-19391f6770b2.jpg" width="600px" />
 
 #Referências
