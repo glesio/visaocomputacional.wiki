@@ -7,3 +7,5 @@ Welcome to the visaocomputacional wiki!
 2.[Filtros](filtros)
 
 3.[Histograma e Otsu](Histograma)
+
+4.[Contorno](contorno)
