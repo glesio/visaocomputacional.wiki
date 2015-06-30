@@ -12,5 +12,9 @@ Os esqueletos possuem várias aplicações na área de processamento de imagens,
 
 #Resultados
 
+<img src="https://cloud.githubusercontent.com/assets/12958486/8432493/dab9ed52-1f16-11e5-86f0-a5005dd9c6b2.jpg" width="600px" />
+
+Número de pixels do esqueleto: 3404
+
 
 #Referências
