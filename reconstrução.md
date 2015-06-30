@@ -56,7 +56,7 @@ class Reconstrucao(object):
         pyplot.show()
 
 
-
+# Run Code
 if __name__ == '__main__':
     Reconstrucao().run()
 
