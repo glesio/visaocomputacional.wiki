@@ -44,7 +44,7 @@ axes[1].imshow(s2, cmap=plt.cm.gray,interpolation='nearest')
 
 plt.show()
 ```
-A código fonte mostra que depois que a imagem é lida é preciso binarizá-la e em seguida extrair o esqueleto através da função medial_axis. Perceba que o parâmetro return_distance=True retorna a transformada da distância para a variável distancia. Como tenho o esqueleto na variável s1 e a transformada da distância na variável distancia, basta desenhar os círculos em volta dos pixels do esqueleto com raio = distancia. Para definir quais circulos devo considerar,  uma condição limita o tamanho dos circulos:  
+O código fonte mostra que depois que a imagem é lida é preciso binarizá-la e em seguida extrair o esqueleto através da função medial_axis. Perceba que o parâmetro return_distance=True retorna a transformada da distância para a variável distancia. Como tenho o esqueleto na variável s1 e a transformada da distância na variável distancia, basta desenhar os círculos em volta dos pixels do esqueleto com raio = distancia. Para definir quais circulos devo considerar,  uma condição limita o tamanho dos circulos:  
 ```python
 if (int(distancia[i,j])>0)
 ```
