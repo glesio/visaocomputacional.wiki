@@ -7,42 +7,59 @@ Reconstrução não linear de objetos através da Transformada Distância e do e
 
 #Código
 ```python
-import matplotlib.pyplot as plt
-from skimage.filter import threshold_otsu
-from skimage.morphology import medial_axis
+from function import image_path
+
+from matplotlib import pyplot
+from skimage import filter
+from skimage import morphology
 from skimage import io
-from skimage import color
 from skimage.draw import circle_perimeter_aa
 
-img = io.imread("l01.jpg")
-im =  color.rgb2gray(img)
-thresh = threshold_otsu(im)
-data = im < thresh
-s1, distancia = medial_axis(data, return_distance=True)
-s2=s1
+class Reconstrucao(object):
+
+    def __init__(self, image_name = 'macrophyllum/l04.jpg'):
+        self.__img_path = image_path(image_name)   
+
+    def __transform(self):
+        img_gray = io.imread(self.__img_path, True)
+        
+        thresh = filter.threshold_otsu(img_gray)
+        data = img_gray < thresh
+        s1, self.__distancia = morphology.medial_axis(data, return_distance=True)
+        self.__s2 = s1
+
+        for i in range(len(s1)):
+            for j in range(len(s1)):
+                if (s1[i,j] <> False): #Percorre o esqueleto da imagem
+                    x, y,val = circle_perimeter_aa(i, j, int(self.__distancia[i,j]))
+
+                    #desenha um circulo ao redor do pixel do esqueleto
+                    #i,j coordenadas do centro  -- int(distance[i,j]=raio do circulo)
+                    #x,y = índices dos pixels  ---- val = intensidade
+
+                    #Define quais circulos devem ficar de acordo com o raio
+                    if (int(self.__distancia[i,j]) > 0):
+                        self.__s2[x, y] = True
+                    else:
+                        self.__s2[x, y] = False
+                else:
+                    self.__s2[i, j] = False        
 
 
-for i in range(len(s1)):
-    for j in range(len(s1)):
-        if (s1[i,j]<>False): #Percorre o esqueleto da imagem
-            x, y,val = circle_perimeter_aa(i, j, int(distancia[i,j]))
-            #desenha um circulo ao redor do pixel do esqueleto
-            #i,j coordenadas do centro  -- int(distance[i,j]=raio do circulo)
-            #x,y = índices dos pixels  ---- val = intensidade
-            
-             #Define quais circulos devem ficar de acordo com o raio
-            if (int(distancia[i,j])>0):
-                s2[x, y] = True
-            else:
-                s2[x, y] = False
-        else:
-            s2[i, j] = False
-            
-fig, axes = plt.subplots(ncols=2)
-axes[0].imshow(distancia, cmap=plt.cm.gray,interpolation='nearest')
-axes[1].imshow(s2, cmap=plt.cm.gray,interpolation='nearest')
+    def run(self):
+        self.__transform()
 
-plt.show()
+        fig, axes = pyplot.subplots(ncols=2)
+        axes[0].imshow(self.__distancia, cmap=pyplot.cm.gray,interpolation='nearest')
+        axes[1].imshow(self.__s2, cmap=pyplot.cm.gray,interpolation='nearest')
+        
+        pyplot.show()
+
+
+
+if __name__ == '__main__':
+    Reconstrucao().run()
+
 ```
 O código fonte mostra que depois que a imagem é lida é preciso binarizá-la e em seguida extrair o esqueleto através da função medial_axis. Perceba que o parâmetro return_distance=True retorna a transformada da distância para a variável distancia. Como tenho o esqueleto na variável s1 e a transformada da distância na variável distancia, basta desenhar os círculos em volta dos pixels do esqueleto com raio = distancia. Para definir quais circulos devo considerar,  uma condição limita o tamanho dos circulos:  
 ```python
