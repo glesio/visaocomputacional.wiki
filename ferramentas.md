@@ -1,0 +1,9 @@
+#Ferramentas
+Todos os códigos foram escritos na linguagem python utilizando o ambiente de desenvolvimento [anaconda](https://store.continuum.io/cshop/anaconda/). Essa ferramenta contém praticamente todas as bibliotecas e IDE's para desenvolvimento de aplicações científicas em python. O editor spyder foi utilizado devido sua interface gráfica agradável e facilidades na identificação de erros. O spyder está integrado em anaconda. 
+
+#Bibliotecas
+As principais bibliotecas utilizadas nesse projeto foram: 
+   *  [skimage](http://scikit-image.org/): Coleção de funções para processamento de imagem
+   *  [Numpy](http://www.numpy.org/): Funções matemáticas para manipulação de matrizes e vetores
+   *  [Matplotlib](http://matplotlib.org/): Funções para plotagem de Imagens e Gráficos. Útil na visualização de resultados.
+   *  [Scipy](http://www.scipy.org/scipylib/index.html): Contém rotinas númericas para manipulação de imagens, como filtros. 
