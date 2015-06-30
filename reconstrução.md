@@ -1,0 +1,50 @@
+Reconstrução não linear de objetos através da Transformada Distância e do esqueleto
+
+#Teoria
+A ideia é reconstruir objetos a partir do esqueleto e da transformada da distância. Para cada ponto do esqueleto desenha-se um círculo cujo raio é dado pela transformada da distância. A união dos círculos retorna uma forma muito próxima do objeto original [LEVADA,2015].
+  * Para pontos do esqueleto próximos da borda, os círculos serão pequenos.
+  * Já em pontos mais “para dentro” do esqueleto, a tendência é que os círculos aumentem.
+
+#Código
+```python
+import matplotlib.pyplot as plt
+from skimage.filter import threshold_otsu
+from skimage.morphology import medial_axis
+from skimage import io
+from skimage import color
+from skimage.draw import circle_perimeter_aa
+
+img = io.imread("l01.jpg")
+im =  color.rgb2gray(img)
+thresh = threshold_otsu(im)
+data = im < thresh
+s1, distancia = medial_axis(data, return_distance=True)
+s2=s1
+
+
+for i in range(len(s1)):
+    for j in range(len(s1)):
+        if (s1[i,j]<>False): #Percorre o esqueleto da imagem
+            x, y,val = circle_perimeter_aa(i, j, int(distancia[i,j]))
+            #desenha um circulo ao redor do pixel do esqueleto
+            #i,j coordenadas do centro  -- int(distance[i,j]=raio do circulo)
+            #x,y = índices dos pixels  ---- val = intensidade
+            
+             #Define quais circulos devem ficar de acordo com o raio
+            if (int(distancia[i,j])>0):
+                s2[x, y] = True
+            else:
+                s2[x, y] = False
+        else:
+            s2[i, j] = False
+            
+fig, axes = plt.subplots(ncols=2)
+axes[0].imshow(distancia, cmap=plt.cm.gray,interpolation='nearest')
+axes[1].imshow(s2, cmap=plt.cm.gray,interpolation='nearest')
+
+plt.show()
+```
+#Resultados
+
+
+#Referências
