@@ -52,3 +52,4 @@ Número de pixels do esqueleto: 3404
 
 
 #Referências
+LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
