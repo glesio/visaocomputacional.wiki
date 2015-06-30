@@ -11,3 +11,5 @@ Welcome to the visaocomputacional wiki!
 4.[Contorno](contorno)
 
 5.[Esqueletização](esqueletização)
+
+6.[Reconstrução](reconstrução)
