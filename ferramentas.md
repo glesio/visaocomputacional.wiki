@@ -7,3 +7,5 @@ As principais bibliotecas utilizadas nesse projeto foram:
    *  [Numpy](http://www.numpy.org/): Funções matemáticas para manipulação de matrizes e vetores
    *  [Matplotlib](http://matplotlib.org/): Funções para plotagem de Imagens e Gráficos. Útil na visualização de resultados.
    *  [Scipy](http://www.scipy.org/scipylib/index.html): Contém rotinas númericas para manipulação de imagens, como filtros. 
+   *  [OpenCV](http://opencv.org/): Funções para visão computacional
+   *  [Math](https://docs.python.org/2/library/math.html): Funções matemáticas para manipulação de dados
