@@ -1,7 +1,7 @@
 Reconstrução não linear de objetos através da Transformada Distância e do esqueleto
 
 #Teoria
-A ideia é reconstruir objetos a partir do esqueleto e da transformada da distância. Para cada ponto do esqueleto desenha-se um círculo cujo raio é dado pela transformada da distância. A união dos círculos retorna uma forma muito próxima do objeto original [LEVADA,2015].
+**Reconstrução:** A ideia é reconstruir objetos a partir do esqueleto e da transformada da distância. Para cada ponto do esqueleto desenha-se um círculo cujo raio é dado pela transformada da distância. A união dos círculos retorna uma forma muito próxima do objeto original [LEVADA,2015].
   * Para pontos do esqueleto próximos da borda, os círculos serão pequenos.
   * Já em pontos mais “para dentro” do esqueleto, a tendência é que os círculos aumentem.
 
