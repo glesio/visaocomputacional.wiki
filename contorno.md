@@ -29,7 +29,7 @@ class Contorno(object):
         # Find contours at a constant value of 0.5
         self.__contours = measure.find_contours(self.__img_gray, 0.5)
 
-        arclen=0.0
+        self.__arclen = 0.0
         for n, contour in enumerate(self.__contours):
             arclenTemp=0.0
             for indice, valor in enumerate(contour):
@@ -41,13 +41,18 @@ class Contorno(object):
                     elif d1+d2 == 1:
                         arclenTemp+=1
 
-            if arclenTemp > arclen:
+            if arclenTemp > self.__arclen:
                 self.__arclen = arclenTemp
                 self.__bestn = n
-
+        #self.__bestn = 0
+        print self.__contours[0]
     def run(self):
 
         self.__transform()
+        
+
+        #print "\nExtração Paramétrica do contorno"
+        #print self.__contours[contorno['bestn']]
 
         pyplot.annotate('Tamanho do array do contorno: ' + str(np.shape(self.__contours[self.__bestn])[0]), xy=(0, -150)) 
         pyplot.annotate('Comprimento de Arco: ' + str(self.__arclen), xy=(0, -100))
