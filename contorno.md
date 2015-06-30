@@ -66,6 +66,34 @@ class Contorno(object):
 if __name__ == '__main__':     
      Contorno().run()
 ```
-
+A função transform binariza a imagem de forma a facilitar a identificação das bordas. Em seguida a função measure.find_contours retorna as coordenadas do contorno onde as diferença de intensidades forem maior que 0.5. Essa função retorna vários arrays, portanto o restante da função transform calcula o array que melhor descreve o contorno, bem como o valor do comprimento de arco ao longo desse contorno. 
 
 #Resultados
+<img src="https://cloud.githubusercontent.com/assets/12958486/8431830/7a7aa4d0-1f12-11e5-8b07-a099e2371acf.jpg" width="600px" />
+
+Extração Paramétrica do contorno:
+[[ 943.5  475. ]
+ [ 943.5  474. ]
+ [ 943.5  473. ]
+ ..., 
+ [ 942.5  476. ]
+ [ 943.   475.5]
+ [ 943.5  475. ]]
+[[943 475]
+ [943 474]
+ [943 473]
+ ..., 
+ [942 476]
+ [943 475]
+ [943 475]]
+(4421, 2)
+943
+
+Tamanho do array do contorno
+(4421, 2)
+
+Comprimento de Arco = Perímetro
+4042.16774773
+
+Area
+224087
