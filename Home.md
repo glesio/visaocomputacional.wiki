@@ -9,3 +9,5 @@ Welcome to the visaocomputacional wiki!
 3.[Histograma e Otsu](Histograma)
 
 4.[Contorno](contorno)
+
+5.[Esqueletização](esqueletização)
