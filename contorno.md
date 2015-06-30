@@ -69,6 +69,8 @@ if __name__ == '__main__':
 A função transform binariza a imagem de forma a facilitar a identificação das bordas. Em seguida a função measure.find_contours retorna as coordenadas do contorno onde as diferença de intensidades forem maior que 0.5. Essa função retorna vários arrays, portanto o restante da função transform calcula o array que melhor descreve o contorno, bem como o valor do comprimento de arco ao longo desse contorno. 
 
 #Resultados
+Os resultados mostram a plotagem dos pontos extraídos do contorno em azul. Logo abaixo da image é possível verificar alguns pontos extraídos do contorno (O spyder não plota todos os pontos extraídos, mas eles foram armazenados) e informações como tamanho do array, comprimento de arco e perímetro.
+
 <img src="https://cloud.githubusercontent.com/assets/12958486/8431830/7a7aa4d0-1f12-11e5-8b07-a099e2371acf.jpg" width="600px" />
 
 Extração Paramétrica do contorno:
