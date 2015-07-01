@@ -10,6 +10,10 @@ Curvatura: É a taxa de variação do vetor tangente unitário ao longo do deslo
 
 * Curva suave, há variação suave no vetor tangente.
 
+Para o estudo de formas a curvatura, é fundamental, pois pontos de alta curvatura concentram
+informação geométrica relevante (por exemplo, cantos dos objetos). Poderosa ferramenta para
+caracterização de formas.
+
 ## Código
 ```python
 from function import image_path
