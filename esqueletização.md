@@ -42,6 +42,11 @@ if __name__ == '__main__':
 ```
 A função transform binariza a imagem e a função skimage.morphology.medial_axis(img) realiza a esqueletização da imagem, através da identificação dos pontos que compõem o esqueleto.
 
+```python
+img = img < otsu # Threshold the image  
+self.__img_medial_axis = skimage.morphology.medial_axis(img)
+```
+
 #Resultados
 
 Os resultados mostram os pontos que compõem o esqueleto, bem como o número de pixels deste esqueleto, que pode ser usado como uma característica útil em classificações.
