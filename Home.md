@@ -14,4 +14,4 @@ Welcome to the visaocomputacional wiki!
 
 6.[Reconstrução](reconstrução)
 
-6.[Curvatura](Curvatura)
+7.[Curvatura](Curvatura)
