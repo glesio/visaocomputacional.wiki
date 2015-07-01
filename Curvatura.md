@@ -28,16 +28,18 @@ class Curvatura(object):
         self.__img_path = image_path(image_name)   
 
     def __transform(self):
-        self.__img_gray = io.imread(self.__img_path, True) # Transformar em escala de cinza para reduzir a dimensionalidade
-        self.__img_otsu = filter.threshold_otsu(self.__img_gray) #Aplicar otsu para binarizar a imagem
+        # Transformar em escala de cinza para reduzir a dimensionalidade
+        self.__img_gray = io.imread(self.__img_path, True) 
+        #Aplicar otsu para binarizar a imagem
+        self.__img_otsu = filter.threshold_otsu(self.__img_gray) 
+
         self.__img_gray = self.__img_gray < self.__img_otsu 
 
-         # Find contours at a constant value of 0.5
+        # Procura contornos da imagem binarizada
         self.__contours = measure.find_contours(self.__img_gray, 0.5)
 
         arclen=0.0
         for n, contour in enumerate(self.__contours):
-
             arclenTemp=0.0
             for indice, valor in enumerate(contour):
                 if indice > 0:
@@ -59,6 +61,7 @@ class Curvatura(object):
 
         vetor = [] #vetor que irá receber as curvaturas k(t)
 
+        # Inverter as posições em relação a fórmula pois o x esta no lugar do y
         for i in range(len(aux)-2):
             b1 = ( (aux[i-2,1]+aux[i+2,1]) + (2*(aux[i-1,1] + aux[i+1,1])) - (6*aux[i,1]) ) / 12
             b2 = ( (aux[i-2,0]+aux[i+2,0]) + (2*(aux[i-1,0] + aux[i+1,0])) - (6*aux[i,0]) ) / 12
@@ -94,12 +97,15 @@ if __name__ == '__main__':
 ```
 
 ```python
-self.__img_gray = io.imread(self.__img_path, True) # Transformar em escala de cinza para reduzir a dimensionalidade
-        self.__img_otsu = filter.threshold_otsu(self.__img_gray) #Aplicar otsu para binarizar a imagem
-        self.__img_gray = self.__img_gray < self.__img_otsu 
+# Transformar em escala de cinza para reduzir a dimensionalidade
+self.__img_gray = io.imread(self.__img_path, True) 
+#Aplicar otsu para binarizar a imagem
+self.__img_otsu = filter.threshold_otsu(self.__img_gray) 
 
-         # Find contours at a constant value of 0.5
-        self.__contours = measure.find_contours(self.__img_gray, 0.5)
+self.__img_gray = self.__img_gray < self.__img_otsu 
+
+# Procura contornos da imagem binarizada
+self.__contours = measure.find_contours(self.__img_gray, 0.5)
 ```
 
 ## Resultados
