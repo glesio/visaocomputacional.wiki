@@ -13,3 +13,5 @@ Welcome to the visaocomputacional wiki!
 5.[Esqueletização](esqueletização)
 
 6.[Reconstrução](reconstrução)
+
+6.[Curvatura](Curvatura)
