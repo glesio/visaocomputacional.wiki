@@ -162,3 +162,7 @@ Algumas linhas do arquivo **folhas.data** com as características extraídas.
 0.198553849211,2747.59711319,75175,2085,kelloggii
 0.210227366111,2706.63874375,83695,2097,kelloggii
 ```
+
+## Referências
+
+LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
