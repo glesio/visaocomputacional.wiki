@@ -1,7 +1,8 @@
 # Curvatura
 
+Cálculo da curvatura local para cada ponto do objeto (função que associa a cada ponto do contorno um valor de curvatura).
 
-# Código
+## Código
 ```python
 from function import image_path
 from skimage import io
