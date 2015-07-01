@@ -103,3 +103,7 @@ self.__bestn = bestn
 Imagem binarizada com o contorno obtido pela curvatura e as caracteristicas extraidas.
 
 ![curvatura_media](https://cloud.githubusercontent.com/assets/191910/8466230/aa06e316-2026-11e5-96af-32a926bf2967.png)
+
+## Referências
+
+LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
