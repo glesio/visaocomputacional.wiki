@@ -93,6 +93,15 @@ if __name__ == '__main__':
     Curvatura().run()
 ```
 
+```python
+self.__img_gray = io.imread(self.__img_path, True) # Transformar em escala de cinza para reduzir a dimensionalidade
+        self.__img_otsu = filter.threshold_otsu(self.__img_gray) #Aplicar otsu para binarizar a imagem
+        self.__img_gray = self.__img_gray < self.__img_otsu 
+
+         # Find contours at a constant value of 0.5
+        self.__contours = measure.find_contours(self.__img_gray, 0.5)
+```
+
 ## Resultados
 
 A Figura abaixo mostra o a curvatura da imagem, média local, posição do melhor array e dimensão do vetor de curvaturas.
