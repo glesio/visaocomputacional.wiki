@@ -1,5 +1,3 @@
-# Curvatura
-
 Cálculo da curvatura local para cada ponto do objeto (função que associa a cada ponto do contorno um valor de curvatura).
 
 ## Teoria
