@@ -91,8 +91,7 @@ A função image_path serve para automatizar a busca por imagens que serão proc
 ```python
 import os 
 def image_path(image_name = ''):    
-    return os.path.realpath(os.path.dirname(os.path.realpath(__file__)) + '/../../images/') + '/' + image_name
-
+    return os.path.realpath(os.path.join(os.path.dirname(os.path.realpath(__file__)), '..', 'images', image_name))
 ```
 
 # Resultados
