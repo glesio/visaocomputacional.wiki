@@ -63,7 +63,7 @@ if __name__ == '__main__':
 ```
 O código fonte mostra que depois que a imagem é lida é preciso binarizá-la e em seguida extrair o esqueleto através da função medial_axis. Perceba que o parâmetro return_distance=True retorna a transformada da distância para a variável distancia. Como tenho o esqueleto na variável s1 e a transformada da distância na variável distancia, basta desenhar os círculos em volta dos pixels do esqueleto com raio = distancia. Para definir quais circulos devo considerar,  uma condição limita o tamanho dos circulos:  
 ```python
-if (int(distancia[i,j])>0)
+ if (int(self.__distancia[i,j]) > 0):
 ```
 Dessa forma, o programa irá considerar círculos de raio pequenos, o que dá maior precisão, pois segundo [LEVADA,2015] para T muito alto, aproximação muito grosseira: poucos pontos no esqueleto → figura tenderá a
 uma bola. Para T próximo de 0, precisão maior na reconstrução.
