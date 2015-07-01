@@ -15,3 +15,9 @@ Welcome to the visaocomputacional wiki!
 6.[Reconstrução](reconstrução)
 
 7.[Curvatura](Curvatura)
+
+8.[Curvatura Média](Curvatura-Média)
+
+9.[Características](Curvatura-Média)
+
+10.[KNN](KNN)
