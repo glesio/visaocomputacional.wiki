@@ -67,8 +67,8 @@ class CurvaturaMedia(object):
 
         self.__transform()
         
-        pyplot.annotate('Media da curvatura: ' + str(self.__media_curvatura) , xy=(10, -180), color='black')
-        pyplot.annotate('Comprimento de Arco: ' + str(self.__comprimento_arco) , xy=(10, -130), color='black')
+        pyplot.annotate('Media da curvatura: ' + "{:.4f}".format(self.__media_curvatura) , xy=(10, -180), color='black')
+        pyplot.annotate('Comprimento de Arco: ' + "{:.4f}".format(self.__comprimento_arco) , xy=(10, -130), color='black')
         pyplot.annotate('Area: ' + str(self.__area) , xy=(10, -90), color='black')
         pyplot.annotate('Numero de pixels do esqueleto: ' + str(self.__esqueleto_pixel) , xy=(10, -50), color='black')
         pyplot.annotate('Posicao do melhor array: ' + str(self.__bestn) , xy=(10, -10), color='black')
