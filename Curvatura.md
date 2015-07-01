@@ -3,7 +3,7 @@
 Cálculo da curvatura local para cada ponto do objeto (função que associa a cada ponto do contorno um valor de curvatura).
 
 ## Teoria
-Curvatura: É a taxa de variação do vetor tangente unitário ao longo do deslocamento sob a curva  [LEVADA,2015].
+**Curvatura:** É a taxa de variação do vetor tangente unitário ao longo do deslocamento sob a curva  [LEVADA,2015].
 
 * Reta, não existe curvatura, pois o vetor tangente sempre está sobre a curva, ou seja, o
 ângulo do vetor tangente com relação a horizontal nunca muda.
@@ -26,7 +26,7 @@ import math
 
 class Curvatura(object):
 
-    def __init__(self, image_name = 'negundo/l02.jpg'):
+    def __init__(self, image_name = 'macrophyllum/l04.jpg'):
         self.__img_path = image_path(image_name)   
 
     def __transform(self):
@@ -80,7 +80,7 @@ class Curvatura(object):
 
         pyplot.annotate('Posicao do melhor array: ' + str(self.__bestn), xy=(10, -150), color='black')
         pyplot.annotate('Dimensao do vetor de curvaturas: ' + str(self.__dimensao), xy=(10, -100), color='black')
-        pyplot.annotate('Media: ' + str(self.__media), xy=(10, -50), color='black')
+        pyplot.annotate('Media local: ' + str(self.__media), xy=(10, -50), color='black')
         pyplot.imshow(self.__img_gray, interpolation='nearest', cmap=pyplot.cm.gray)
 
         for contour in self.__contours:
@@ -94,6 +94,12 @@ class Curvatura(object):
 if __name__ == '__main__':
     Curvatura().run()
 ```
+
+## Resultados
+
+A Figura abaixo mostra o a curvatura da imagem utilizando o codigo apresentado acima.
+
+![curvatura](https://cloud.githubusercontent.com/assets/191910/8465142/f941aeba-201d-11e5-8b8a-c6aabe7a9c6f.png)
 
 ## Referências
 
