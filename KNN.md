@@ -1,4 +1,14 @@
-# Código
+Classificação dos padrões com uma técnica supervisionada vista no curso (MAP, KNN, NMC, SVM)
+
+Avaliação do desempenho através da matriz de confusão (taxa de acerto ou erro)
+
+## Teoria
+
+KNN (K-Nearest Neighbors) é um método não-paramétrico e não linear. Cada amostra define uma região de influência no espaço de características de modo que a superfície de decisão é não-linear (união de arestas da tesselação de Voronoi) [LEVADA,2015].
+
+![voroni](http://www.cs.wustl.edu/~pless/546/lectures/f16_voronoi.jpg)
+
+## Código
 ```python
 
 from function import data_path
@@ -97,3 +107,6 @@ class KNN(object):
 if __name__ == '__main__':
     KNN().run(k=3, split=0.6)
 ```
+
+#Referências
+LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
