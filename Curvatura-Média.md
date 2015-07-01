@@ -1,4 +1,4 @@
-# Código
+## Código
 ```python
 from function import image_path
 from skimage import io
@@ -85,3 +85,7 @@ class CurvaturaMedia(object):
 if __name__  == '__main__':
     CurvaturaMedia().run()
 ```
+
+## Resultado
+
+![curvatura_media](https://cloud.githubusercontent.com/assets/191910/8466230/aa06e316-2026-11e5-96af-32a926bf2967.png)
