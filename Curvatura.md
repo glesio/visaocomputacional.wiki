@@ -95,7 +95,7 @@ if __name__ == '__main__':
 
 ## Resultados
 
-A Figura abaixo mostra o a curvatura da imagem utilizando o codigo apresentado acima.
+A Figura abaixo mostra o a curvatura da imagem, média local, posição do melhor array e dimensão do vetor de curvaturas.
 
 ![curvatura](https://cloud.githubusercontent.com/assets/191910/8465142/f941aeba-201d-11e5-8b8a-c6aabe7a9c6f.png)
 
