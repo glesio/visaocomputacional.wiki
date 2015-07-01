@@ -2,6 +2,14 @@
 
 Cálculo da curvatura local para cada ponto do objeto (função que associa a cada ponto do contorno um valor de curvatura).
 
+## Teoria
+Curvatura: É a taxa de variação do vetor tangente unitário ao longo do deslocamento sob a curva.
+
+* Reta, não existe curvatura, pois o vetor tangente sempre está sobre a curva, ou seja, o
+ângulo do vetor tangente com relação a horizontal nunca muda.
+
+* Curva suave, há variação suave no vetor tangente.
+
 ## Código
 ```python
 from function import image_path
