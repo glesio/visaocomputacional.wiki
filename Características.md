@@ -149,3 +149,16 @@ def run(self):
     print '100%'
     print 'Total Imagens: ' + str(count)
 ```
+
+## Resultado
+
+Algumas linhas do arquivo **folhas.data** com as características extraídas.
+```
+0.232435617959,1301.9381669,33773,1738,circinatum
+0.237947164893,1956.42344828,57358,2181,circinatum
+0.226677486374,1683.89653634,47088,2153,circinatum
+0.227777525448,1484.66608897,42544,1479,circinatum
+0.21792612253,2285.08239457,72580,2005,kelloggii
+0.198553849211,2747.59711319,75175,2085,kelloggii
+0.210227366111,2706.63874375,83695,2097,kelloggii
+```
