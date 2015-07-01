@@ -100,13 +100,36 @@ class KNN(object):
         print '\n\n'
         print 'Total imagens para treinamento: ' + str(len(training_set))
         print 'Total imagens para teste: ' + str(len(test_set))
-        print 'Taxa de Acerto: ' + str(accuracy) + '%'
+        print 'Taxa de Acerto: ' + "{:.2f}".format(accuracy) + '%'
              
 
 # Run Code
 if __name__ == '__main__':
-    KNN().run(k=3, split=0.6)
+    KNN().run(k=3, split=0.7)
 ```
+
+## Resultado
+
+Após extrair as características das folhas os resultados obtidos são:
+
+Para o k=3 e split=0.7
+```
+Total imagens para treinamento: 80
+Total imagens para teste: 33
+Taxa de Acerto: 63.64%
+```
+```
+Total imagens para treinamento: 88
+Total imagens para teste: 25
+Taxa de Acerto: 72.00%
+```
+```
+Total imagens para treinamento: 82
+Total imagens para teste: 31
+Taxa de Acerto: 54.84%
+```
+A taxa de acerto varia de acordo com as imagens selecionadas para o treinamento assim como as imagens utilizada para os testes.
+
 
 #Referências
 LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
