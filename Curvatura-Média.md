@@ -1,3 +1,5 @@
+Cálculo de descritores de formas: curvatura média (média da curvatura para todos os pontos), área, comprimento de arco, tamanho do esqueleto, número de pixel do esqueleto.
+
 ## Código
 ```python
 from function import image_path
