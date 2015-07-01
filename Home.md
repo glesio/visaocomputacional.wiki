@@ -18,6 +18,6 @@ Welcome to the visaocomputacional wiki!
 
 8.[Curvatura Média](Curvatura-Média)
 
-9.[Características](Curvatura-Média)
+9.[Características](Características)
 
 10.[KNN](KNN)
