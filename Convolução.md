@@ -80,7 +80,7 @@ def __transform(self):
         self.__img_gaussian = filter.gaussian_filter(self.__img, self.__blur)
         self.__img_sobel = filter.sobel(rgb2gray(self.__img))
 ```
-A função run executa e transformação e mostra os resultados na tela.
+A função run executa a transformação e mostra os resultados na tela.
 
 
 ##Função Image_Path
