@@ -3,7 +3,7 @@ Para reconhecer padrões é necessário extrair caracteristicas dos objetos/imag
 * Média da Curvatura
 * Comprimento de Arco
 * Área
-* Numero Pixels Esqueleto
+* Número Pixels Esqueleto
 
 As caracteristicas extraidas são gravadas no arquivo **folhas.csv** que está no diretório **data** deste projeto.
 
@@ -110,4 +110,42 @@ class Caracteristica(object):
 
 if __name__ == '__main__':
     Caracteristica().run()
+```
+
+No método run() é definido quais classes de folhas as caracteristicas serão extraidas, e após a extração essas informações são gravadas no arquivo **folha.csv** seguindo a seguinte ordem:
+
+* Média da Curvatura
+* Comprimento de Arco
+* Área
+* Número Pixels Esqueleto
+* Classe da Folha 
+
+```python
+def run(self):
+
+    print 'Gerando Caracteristicas....'
+    images = self.__image_list(image_path('circinatum'), image_path('kelloggii'), image_path('negundo'))
+
+    arquivo = open(data_path(),'w')
+    count = 0
+    for i in images:
+        count+=1
+        img, vetor, arclen, classe = self.__features(i)
+
+        # Media Curvatura
+        arquivo.write(str(np.mean(np.abs(vetor))) + ',')
+        # Comprimento de Arco
+        arquivo.write(str(arclen) + ',')            
+        # Area
+        arquivo.write(str(np.sum(img)) + ',')          
+        # Numero Pixels Esqueleto
+        arquivo.write(str(np.sum(morphology.medial_axis(img))) + ',')
+        # Classe Folhas
+        arquivo.write(classe)
+        arquivo.write("\n")
+
+    arquivo.close()
+
+    print '100%'
+    print 'Total Imagens: ' + str(count)
 ```
