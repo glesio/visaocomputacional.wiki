@@ -1,4 +1,8 @@
-Welcome to the visaocomputacional wiki!
+Está wiki é referente ao projeto da disciplina **Fundamentos de Visão Computacional**, ministrada pelo professor Dr. Alexandre Levada (Departamento de Computação - UFSCar).
+
+Os alunos responsáveis pelo trabalho descrito e exposto são:
+* Gustavo Quirino
+* Glesio Paiva
 
 * [Ferramentas e Bibliotecas](ferramentas)
 
