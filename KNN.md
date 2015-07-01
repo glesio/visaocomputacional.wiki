@@ -108,6 +108,10 @@ if __name__ == '__main__':
     KNN().run(k=3, split=0.7)
 ```
 
+O método **load_data()** recupera as informações das imagens para treinamento e teste. O parâmetro **split** é utilizado para efetuar a seleção aleátorio das imagens para treinamento e teste.
+
+
+
 ## Resultado
 
 Após extrair as características das folhas os resultados obtidos são:
