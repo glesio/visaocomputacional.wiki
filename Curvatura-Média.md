@@ -19,11 +19,12 @@ class CurvaturaMedia(object):
 
     def __transform(self):
         img_gray = io.imread(self.image_path, True)
-        img_otsu = filter.threshold_otsu(img_gray) #Aplicar otsu para binarizar a imagem
+        #Aplicar otsu para binarizar a imagem
+        img_otsu = filter.threshold_otsu(img_gray) 
         self.__img = img_gray < img_otsu
 
 
-        # Find contours at a constant value of 0.5
+        # Procura contornos da imagem binarizada
         self.__contours = measure.find_contours(self.__img, 0.5)
         
         arclen=0.0
@@ -88,6 +89,17 @@ if __name__  == '__main__':
     CurvaturaMedia().run()
 ```
 
+No techo de código abaixo é atribuito os valores (média curvatura, comprimento de arco, área, número de pixels do esqueleto)
+
+```python
+self.__media_curvatura = np.mean(np.abs(vetor))
+self.__comprimento_arco = arclen
+self.__area = np.sum(self.__img)
+self.__esqueleto_pixel = np.sum(morphology.medial_axis(self.__img))
+self.__bestn = bestn
+```
 ## Resultado
+
+Imagem binarizada com o contorno obtido pela curvatura e as caracteristicas extraidas.
 
 ![curvatura_media](https://cloud.githubusercontent.com/assets/191910/8466230/aa06e316-2026-11e5-96af-32a926bf2967.png)
