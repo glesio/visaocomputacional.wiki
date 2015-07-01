@@ -1,4 +1,13 @@
-# Código
+Para reconhecer padrões é necessário extrair caracteristicas dos objetos/imagens. O Código apresentado abaixo processa classes de imagens e extrair caracteristicas como:
+
+* Média da Curvatura
+* Comprimento de Arco
+* Área
+* Numero Pixels Esqueleto
+
+As caracteristicas extraidas são gravadas no arquivo **folhas.csv** que está no diretório **data** deste projeto.
+
+## Código
 ```python
 from function import image_path
 from function import data_path
