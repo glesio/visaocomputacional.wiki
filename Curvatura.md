@@ -8,7 +8,7 @@ Cálculo da curvatura local para cada ponto do objeto (função que associa a ca
 
 * Curva suave, há variação suave no vetor tangente.
 
-Para o estudo de formas a curvatura, é fundamental, pois pontos de alta curvatura concentram
+Para o estudo de formas a curvatura é fundamental, pois pontos de alta curvatura concentram
 informação geométrica relevante (por exemplo, cantos dos objetos). Poderosa ferramenta para
 caracterização de formas.
 
@@ -110,7 +110,7 @@ self.__contours = measure.find_contours(self.__img_gray, 0.5)
 
 ## Resultados
 
-A Figura abaixo mostra o a curvatura da imagem, média local, posição do melhor array e dimensão do vetor de curvaturas.
+A Figura abaixo mostra a curvatura da imagem, média local, posição do melhor array e dimensão do vetor de curvaturas.
 
 ![curvatura](https://cloud.githubusercontent.com/assets/191910/8465142/f941aeba-201d-11e5-8b8a-c6aabe7a9c6f.png)
 
