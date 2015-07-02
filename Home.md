@@ -4,7 +4,7 @@ Os alunos responsáveis pelo trabalho descrito e exposto são:
 * **Gustavo Quirino**
 * **Glesio Paiva**
 
-
+* * *
 
 [Ferramentas e Bibliotecas](ferramentas)
 
