@@ -1,8 +1,8 @@
 Esta wiki é referente ao projeto da disciplina **Fundamentos de Visão Computacional**, ministrada pelo professor Dr. Alexandre Levada (Departamento de Computação - UFSCar).
 
 Os alunos responsáveis pelo trabalho descrito e exposto são:
-* Gustavo Quirino
-* Glesio Paiva
+* **Gustavo Quirino**
+* **Glesio Paiva**
 
 ## Menu
 
