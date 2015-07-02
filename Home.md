@@ -8,7 +8,7 @@ Os alunos responsáveis pelo trabalho descrito e exposto são:
 
 [Ferramentas e Bibliotecas](ferramentas)
 
-[Repositório](https://github.com/glesio/visaocomputacional)
+[Repositório (GIT)](https://github.com/glesio/visaocomputacional)
 
 [Download (Código Fonte)](https://github.com/glesio/visaocomputacional/archive/master.zip)
 
