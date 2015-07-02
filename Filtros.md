@@ -48,7 +48,7 @@ if __name__ == '__main__':
     Filtro().run()
 
 ```
-A função Transform faz a leitura da imagem, aplica o ruído gaussiano e por fim a imagem ruídosa é filtrada com wiener (janela de dimensões 5x5).
+A função Transform faz a leitura da imagem, aplica o ruído gaussiano e por fim a imagem ruidosa é filtrada com wiener (janela de dimensões 5x5).
 
 ```python
 def __transform(self):
