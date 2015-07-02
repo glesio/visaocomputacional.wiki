@@ -170,7 +170,13 @@ Total imagens para treinamento: 82
 Total imagens para teste: 31
 Taxa de Acerto: 54.84%
 ```
-A taxa de acerto varia de acordo com as imagens selecionadas para o treinamento assim como as imagens utilizada para os testes.
+```
+Total imagens para treinamento: 81
+Total imagens para teste: 32
+Taxa de Acerto: 62.50%
+```
+
+A taxa de acerto varia de acordo com as imagens selecionadas para o treinamento assim como as imagens utilizada para os testes. Os exemplos demonstrados foram executados com as classes **circinatum**, **kelloggii** e **negundo**.
 
 
 ## Referências
