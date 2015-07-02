@@ -89,7 +89,7 @@ if __name__  == '__main__':
     CurvaturaMedia().run()
 ```
 
-No techo de código abaixo é atribuito os valores (média curvatura, comprimento de arco, área, número de pixels do esqueleto)
+No trecho de código abaixo são atribuidos os valores (média curvatura, comprimento de arco, área, número de pixels do esqueleto)
 
 ```python
 self.__media_curvatura = np.mean(np.abs(vetor))
@@ -100,7 +100,7 @@ self.__bestn = bestn
 ```
 ## Resultado
 
-Imagem binarizada com o contorno obtido pela curvatura e as caracteristicas extraidas.
+Imagem binarizada com o contorno obtido pela curvatura e as caracteristicas extraídas.
 
 ![curvatura_media](https://cloud.githubusercontent.com/assets/191910/8466230/aa06e316-2026-11e5-96af-32a926bf2967.png)
 
