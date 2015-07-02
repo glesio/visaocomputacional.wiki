@@ -117,11 +117,49 @@ O método **load_data()** recupera as informações das imagens para treinamento
 Após extrair as características das folhas os resultados obtidos são:
 
 Para o k=3 e split=0.7
+
+Pode-se observar abaixo como foi classificado as imagens e as suas respectivas classes. 
+Neste exemplo a taxa de acerto é de 67.86%. 
 ```
-Total imagens para treinamento: 80
-Total imagens para teste: 33
-Taxa de Acerto: 63.64%
+Classificação: 
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=kelloggii, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=kelloggii, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=kelloggii, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=kelloggii, Classe=circinatum]
+[Classificado=kelloggii, Classe=circinatum]
+[Classificado=circinatum, Classe=circinatum]
+[Classificado=kelloggii, Classe=kelloggii]
+[Classificado=circinatum, Classe=kelloggii]
+[Classificado=kelloggii, Classe=kelloggii]
+[Classificado=kelloggii, Classe=kelloggii]
+[Classificado=kelloggii, Classe=kelloggii]
+[Classificado=circinatum, Classe=kelloggii]
+[Classificado=negundo, Classe=negundo]
+[Classificado=negundo, Classe=negundo]
+[Classificado=kelloggii, Classe=negundo]
+[Classificado=negundo, Classe=negundo]
+[Classificado=negundo, Classe=negundo]
+[Classificado=kelloggii, Classe=negundo]
+[Classificado=negundo, Classe=negundo]
+[Classificado=negundo, Classe=negundo]
+[Classificado=negundo, Classe=negundo]
+
+
+
+Total imagens para treinamento: 85
+Total imagens para teste: 28
+Taxa de Acerto: 67.86%
 ```
+
+Outras execuções (Omitindo a lista de acertos e erros)
+
 ```
 Total imagens para treinamento: 88
 Total imagens para teste: 25
