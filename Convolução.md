@@ -62,7 +62,7 @@ class Convolucao(object):
 if __name__ == '__main__':     
     Convolucao().run()
 ```
-A linha de código abaixo define os valores de variáveis que serão utilizadas ao longo do programa:
+A linha de código abaixo define os valores de variáveis que serão utilizados ao longo do programa:
 
 Nível de Borramento = 8
 
