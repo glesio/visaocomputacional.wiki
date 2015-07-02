@@ -135,5 +135,5 @@ Taxa de Acerto: 54.84%
 A taxa de acerto varia de acordo com as imagens selecionadas para o treinamento assim como as imagens utilizada para os testes.
 
 
-#Referências
+## Referências
 LEVADA, Alexandre; Notas de Aula - Fundamentos de Visão Computacional. 2015.
